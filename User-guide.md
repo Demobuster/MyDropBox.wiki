@@ -1,4 +1,4 @@
-## 1. Introducing
+## 0. Introducing
 
 ### When you visit MyDropBox homepage you can see a promote page with carousel-slider.
 
@@ -9,7 +9,7 @@
 * type 'username', 'password' in the form if you're signed up before and want to log in
 **NOTE**: if you haven't sign up yet, storage will redirect you to registration page.
 
-## 2. Explorer page
+## 1. Explorer page
 
 ### Once you are logged in - you are ready to work.
 
@@ -22,11 +22,11 @@
 * hit on a name of file/folder to download or go through folders tree
 * hit on a '`delete`' icon to delete file
 
-## 3. Uploading*
+## 2. Uploading*
 
 ### Provide a file (one file at a time)
 * hit explorer button to choose a file
 * **OPTIONAL**: type folders structure for this file, if you need to place it somewhere 
 
-## 4. Finishing work
+## 3. Finishing work
 * just hit '`exit`' and your session will be invalidated
