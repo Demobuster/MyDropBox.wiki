@@ -1,6 +1,7 @@
 ## 1. Introducing
 
-When you visit MyDropBox homepage you can see a promote page with carousel-slider.
+### When you visit MyDropBox homepage you can see a promote page with carousel-slider.
+
 * hit '`about`' if you want to learn more about my project
 * hit '`contact`' to visit my GitHub profile
 * by scrolling information slides you can reach the '`share files`' button, which will direct you to '`explorer`' page. 
@@ -10,7 +11,12 @@ When you visit MyDropBox homepage you can see a promote page with carousel-slide
 
 ## 2. Explorer page
 
-### 2.1. Once you are logged in - you are ready to work.
+### Once you are logged in - you are ready to work.
 
 * hit '`upload files`' tab to upload file to your explorer
 * hit 'exit' to finish working
+
+### Uploaded file will appear in your page
+* hit on a name of file/folder to download or go through folders tree
+* hit on a 'delete' icon to delete file
+
