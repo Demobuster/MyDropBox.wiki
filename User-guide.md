@@ -28,3 +28,5 @@
 * hit explorer button to choose a file
 * **OPTIONAL**: type folders structure for this file, if you need to place it somewhere 
 
+## 4. Finishing work
+* just hit '`exit`' and your session will be invalidated
