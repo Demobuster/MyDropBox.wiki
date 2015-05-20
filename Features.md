@@ -1,4 +1,4 @@
-# What is the feautures of it?
+# What is the features of it?
 
 ### MyDropBox Strorage is fully responsive. 
 It means that it adapt to device screen, providing you comfortable and convinience operating.
