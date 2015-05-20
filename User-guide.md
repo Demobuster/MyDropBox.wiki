@@ -1,6 +1,6 @@
 ## 1. Introducing
 
-When you visit [MyDropBox](box-serzh.rhcloud.com/carousel.html) homepage you can see a promote page with carousel-slider.
+When you visit MyDropBox (box-serzh.rhcloud.com/carousel.html) homepage you can see a promote page with carousel-slider.
 * hit 'about' if you want to learn more about my project
 * hit 'contact' to visit my GitHub profile
 * by scrolling information slides you can reach the 'share files' button, which will direct you to 'explorer' page. 
