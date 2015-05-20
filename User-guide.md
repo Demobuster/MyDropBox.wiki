@@ -7,3 +7,10 @@ When you visit MyDropBox homepage you can see a promote page with carousel-slide
 **NOTE**: if you haven't log in yet, storage will redirect you to authorize page.
 * type 'username', 'password' in the form if you're signed up before and want to log in
 **NOTE**: if you haven't sign up yet, storage will redirect you to registration page.
+
+## 2. Explorer page
+
+### 2.1. Once you are logged in - you are ready to work.
+
+* hit '`upload files`' tab to upload file to your explorer
+* hit 'exit' to finish working
