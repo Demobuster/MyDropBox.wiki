@@ -13,9 +13,9 @@ When you wish to upload file you have to obtain a several rules:
 
 ## What is it made of?
 In this project I have used:
-*Cloud application development and hosting platform: Red Hat OpenShift;
-*App Server: Tomcat 7 (JBoss EWS 2.0);
-*Technology: Servlets, JSP, JSTL;
-*Front-end: CSS, js;
-*Revision control system: git;
-*IDE's: Eclipse/NetBeans;
+* Cloud application development and hosting platform: `Red Hat OpenShift`;
+* App Server: `Tomcat 7 (JBoss EWS 2.0)`;
+* Technology: `Servlets`, `JSP`, `JSTL`;
+* Front-end: `CSS`, `js`;
+* Revision control system: `git`;
+* IDE's: `Eclipse`/`NetBeans`;
