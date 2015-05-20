@@ -26,5 +26,5 @@
 
 ### Provide a file (one file at a time)
 * hit explorer button to choose a file
-* **OPTIONAL **: type folders structure for this file, if you need to place it somewhere 
+* **OPTIONAL ** : type folders structure for this file, if you need to place it somewhere 
 
