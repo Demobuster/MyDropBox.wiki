@@ -14,9 +14,16 @@
 ### Once you are logged in - you are ready to work.
 
 * hit '`upload files`' tab to upload file to your explorer
-* hit 'exit' to finish working
+* hit '`exit`' to finish working
+
+*(To see uploading process wiki go to 3.Uploading)
 
 ### Uploaded file will appear in your page
 * hit on a name of file/folder to download or go through folders tree
-* hit on a 'delete' icon to delete file
+* hit on a '`delete`' icon to delete file
+
+## 3. Uploading*
+
+### Provide a file (one file at a time)
+
 
