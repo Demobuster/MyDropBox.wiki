@@ -9,7 +9,6 @@ When you wish to upload file you have to obtain a several rules:
 * username and password can have 0-9 digits, latin symbols, underscore, hyphen with length at least 3 characters and maximum length of 15
 * the total size of you stored content must be under 1GB limit
 * if you want to put you file in a specific folder you must type into the form a path string in next order  `Folder/SubFolder/...`, when Folder is word of Latin letters (also approved '-' and '_' symbols). NOTE: folders managing is an extra option. You can leave that field empty, if you want your file to be stored in a root directory.
-* 
 
 ## What is it made of?
 In this project I have used:
