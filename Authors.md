@@ -1,0 +1,1 @@
+The founder of MyDropBox is Petukhov Sergey, student of Saint Petersburg State Electrotechnical University "LETI".
